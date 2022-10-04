@@ -1,0 +1,1 @@
+fyi `pip install -e .` from the doodleverse-utils clone, inside an activate gym conda env, will locally install the changes into your gym conda env without uploading to pypi
